@@ -1,0 +1,8 @@
+# Універсальний пресет: довгий плавний бленд по фразах.
+crossfade_beats: 32        # 8 тактів
+transition: blend
+bass_swap: true
+bass_swap_hz: 150.0
+target_bpm: median
+max_stretch: 0.08
+curve: equal_power

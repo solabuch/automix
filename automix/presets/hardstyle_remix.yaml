@@ -1,0 +1,11 @@
+# Параметри перетворення треку У хардстайл (окремо від mix-пресету переходів).
+target_bpm: 150.0
+keep_stems: [vocals, other]   # що лишаємо з оригіналу; drums+bass викидаємо
+bed_level: 0.7                 # гучність мелодичного ложа
+kick_level: 1.0
+kick_drive: 8.0               # сила дисторшну кіка («твердість»)
+kick_decay: 14.0             # швидкість згасання хвоста
+bass_level: 0.6
+bass_cutoff: 900.0           # LPF reverse-bass, Гц
+pump_depth: 0.7              # глибина sidechain-пампу (0.7 = провал до 30%)
+master_drive: 1.5           # bus-сатурація майстра
